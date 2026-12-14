@@ -2,9 +2,11 @@
     "compilerOptions": {
         "target": "ES6",
         "module": "esnext",
-        "moduleResolution": "node",
+        "moduleResolution": "bundler",
         "declaration": true,
         "outDir": "./dist",
+        "rootDir": "./src",
+        "types": ["jest"],
         "strict": true,
     },
     "include": ["src"],
